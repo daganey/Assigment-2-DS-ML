@@ -1,0 +1,173 @@
+# Impact of Daily Phone Usage on Personal Productivity
+
+## Overview
+
+This project presents a manually collected dataset that explores the relationship between daily smartphone usage and personal productivity. The dataset contains information about participants' daily habits, including screen time, sleep duration, exercise, work or study hours, and social media usage. The goal is to use these features to predict an individual's productivity level using Machine Learning techniques.
+
+This dataset was created specifically for educational purposes and was **not obtained from Kaggle, the UCI Machine Learning Repository, or any other public dataset repository.**
+
+---
+
+# Title & Collection Method
+
+## Dataset Title
+
+**Impact of Daily Phone Usage on Personal Productivity**
+
+## Collection Method
+
+The dataset was collected manually through questionnaires and daily habit tracking. Participants reported information about their daily smartphone usage, sleeping habits, exercise duration, work or study hours, and time spent on social media. Each participant also rated their overall productivity as **High**, **Medium**, or **Low** based on their daily performance.
+
+A total of **100 samples** were collected.
+
+---
+
+# Dataset Information
+
+| Property | Value |
+|----------|-------|
+| Number of Samples | 100 |
+| Number of Features | 6 |
+| Number of Labels | 1 |
+| Total Columns | 7 |
+| Learning Type | Supervised Learning |
+| Machine Learning Task | Classification |
+
+---
+
+# Features (X)
+
+The following variables are used as input features.
+
+| Feature | Data Type | Description |
+|----------|-----------|-------------|
+| Age | Integer | Participant's age |
+| Screen_Time_Hours | Float | Average daily smartphone usage (hours) |
+| Sleep_Hours | Float | Average hours of sleep per night |
+| Exercise_Minutes | Integer | Daily exercise duration (minutes) |
+| Work_Study_Hours | Float | Daily working or studying hours |
+| Social_Media_Hours | Float | Daily social media usage (hours) |
+
+---
+
+# Label (y)
+
+| Label | Description |
+|--------|-------------|
+| Productivity_Level | Overall productivity level (High, Medium, Low) |
+
+Possible values:
+
+- High
+- Medium
+- Low
+
+---
+
+# Dataset Structure
+
+- **Rows:** 100
+- **Columns:** 7
+- **Input Features:** 6
+- **Output Label:** 1
+
+## Sample Dataset
+
+| Age | Screen_Time_Hours | Sleep_Hours | Exercise_Minutes | Work_Study_Hours | Social_Media_Hours | Productivity_Level |
+|----:|------------------:|------------:|-----------------:|-----------------:|-------------------:|-------------------|
+| 21 | 2.2 | 8.0 | 45 | 7.5 | 1.0 | High |
+| 35 | 2.5 | 7.8 | 30 | 8.0 | 1.5 | High |
+| 18 | 5.4 | 7.2 | 20 | 5.5 | 1.5 | Medium |
+| 26 | 6.9 | 6.0 | 10 | 4.0 | 2.0 | Low |
+| 22 | 3.3 | 8.2 | 60 | 7.2 | 0.9 | High |
+| 24 | 4.1 | 7.5 | 30 | 6.0 | 2.2 | Medium |
+| 20 | 6.8 | 5.9 | 0 | 3.8 | 4.1 | Low |
+| 23 | 2.9 | 8.4 | 45 | 7.8 | 1.1 | High |
+
+---
+
+# Quality Issues
+
+The dataset may contain several common data quality problems that require preprocessing before training a Machine Learning model.
+
+- Missing values
+- Duplicate records
+- Typographical errors
+- Inconsistent formatting (e.g., "High", "high", "HIGH")
+- Outliers (extremely high screen time or work hours)
+- Class imbalance between productivity levels
+
+These issues can be handled using standard preprocessing techniques such as data cleaning, duplicate removal, missing value imputation, encoding categorical variables, and feature scaling.
+
+---
+
+# Machine Learning Use Case
+
+This dataset is suitable for a **Supervised Machine Learning Classification** problem because the target variable (**Productivity_Level**) is known for every observation.
+
+The dataset can be used to predict productivity based on an individual's daily habits.
+
+## Possible Machine Learning Algorithms
+
+- Logistic Regression
+- Decision Tree
+- Random Forest
+- K-Nearest Neighbors (KNN)
+- Support Vector Machine (SVM)
+- Naive Bayes
+
+---
+
+# Applications
+
+The dataset can be used to:
+
+- Predict personal productivity.
+- Analyze the effect of smartphone usage on productivity.
+- Recommend healthier daily habits.
+- Help students improve study performance.
+- Support employee productivity analysis.
+- Build intelligent productivity recommendation systems.
+
+---
+
+# Data Science Lifecycle
+
+This dataset fits into the following stages of the Data Science lifecycle:
+
+1. Problem Definition
+2. Data Collection
+3. Data Cleaning and Preprocessing
+4. Exploratory Data Analysis (EDA)
+5. Feature Engineering
+6. Model Training
+7. Model Evaluation
+8. Model Deployment
+
+---
+
+# Repository Structure
+
+```text
+productivity-dataset/
+│
+├── README.md
+├── productivity_dataset_100_samples.csv
+├── Productivity_Research_Paper.pdf
+├── Productivity_Research_Paper.docx
+└── notebooks/
+```
+
+---
+
+# Conclusion
+
+The **Impact of Daily Phone Usage on Personal Productivity** dataset contains **100 observations** and **7 variables**, including **6 input features** and **1 target label**. It provides a practical example for learning data preprocessing, exploratory data analysis, and supervised classification techniques. The dataset demonstrates how daily habits such as screen time, sleep, exercise, work or study hours, and social media usage can be analyzed to predict personal productivity using Machine Learning.
+
+---
+
+## Author
+
+**Machine Learning Assignment**
+
+Dataset created manually for educational purposes.
